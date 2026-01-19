@@ -11,10 +11,10 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-12">
           {/* About Section */}
           <div className="md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4 text-emerald-400">Parmarth Yoga</h3>
+            <h3 className="text-2xl font-bold mb-4 text-emerald-400">Anju’s Om Yoga Studio</h3>
             <p className="text-gray-300 mb-4 leading-relaxed">
-              अथ योगानुशासनम् ॥<br />
-              Reform Oneself from PARMARTH
+              10+ Years in Business ॥<br />
+              Reform Oneself from Om Yoga Studio
             </p>
             <p className="text-gray-400 leading-relaxed">
               Experience authentic yoga practice in the heart of Maninagar, Ahmedabad. 
@@ -61,17 +61,17 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-1" />
                 <div>
-                  <a href="tel:+917990767955" className="text-gray-300 hover:text-emerald-400 transition-colors duration-300">
-                    +91 79907 67955
+                  <a href="tel:+919157958031" className="text-gray-300 hover:text-emerald-400 transition-colors duration-300">
+                    +91 91579 58031
                   </a>
-                  <p className="text-sm text-gray-500">Devarshi Mehta</p>
+                  <p className="text-sm text-gray-500">Anju Samtani</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-1" />
                 <span className="text-gray-300 text-sm leading-relaxed">
-                  35, Kamlesh Society, Opp. Little Star School,<br />
-                  Kankaria, Maninagar, Ahmedabad 380022
+                  Nagnath Apartment, Sardar Chimabhai Patel Marg, Daxini Society, Maninagar,<br />
+                  Ahmedabad, Gujarat 380008, India
                 </span>
               </li>
             </ul>
@@ -81,7 +81,6 @@ const Footer = () => {
         {/* Working Hours */}
         <div className="mt-12 pt-8 border-t border-gray-800">
           <div className="flex items-start gap-3 justify-center text-center">
-            {/* <Clock className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-1" /> */}
             <div>
               <h4 className="font-semibold mb-2 text-emerald-400">Working Hours</h4>
               <p className="text-gray-300 text-sm">
@@ -98,7 +97,7 @@ const Footer = () => {
         <div className="mt-12 pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm">
-              &copy; {currentYear} Parmarth Yoga. All rights reserved.
+              &copy; {currentYear} Anju’s Om Yoga Studio. All rights reserved.
             </p>
           </div>
         </div>

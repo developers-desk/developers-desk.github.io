@@ -8,11 +8,13 @@ import Classes from "./pages/Classes";
 import Reviews from "./pages/Reviews";
 import Contact from "./pages/Contact";
 import { Toaster } from "./components/ui/sonner";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
+        <ScrollToTop />
         <Header />
         <main className="pt-20">
           <Routes>
