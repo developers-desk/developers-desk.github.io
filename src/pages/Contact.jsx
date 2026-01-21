@@ -65,9 +65,9 @@ const Contact = () => {
   return (
     <div className="contact-page">
       <SEOHelmet 
-        title="Contact Anju’s Om Yoga Studio - Book Free Demo Class | Maninagar, Ahmedabad"
-        description="Contact Anju’s Om Yoga Studio to book your free demo class. Call +91 79907 67955 or visit us at Kankaria, Maninagar, Ahmedabad. Get directions and schedule information."
-        keywords="contact yoga studio Ahmedabad, book yoga class, free demo yoga class, yoga studio location Maninagar, Anju’s Om Yoga Studio contact number"
+        title="Contact Yoga by Tarjni - Book Free Demo Class | Paldi, Ahmedabad"
+        description="Contact Yoga by Tarjni to book your free demo class. Call +91 90990 18794 or visit us at Kankaria, Paldi, Ahmedabad. Get directions and schedule information."
+        keywords="contact yoga studio Ahmedabad, book yoga class, free demo yoga class, yoga studio location Paldi, Yoga by Tarjni contact number"
       />
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-b from-emerald-50 to-white">
@@ -98,10 +98,10 @@ const Contact = () => {
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">Phone</h3>
-                        <a href="tel:+919157958031" className="text-emerald-600 hover:text-emerald-700 text-lg">
-                          +91 79907 67955
+                        <a href="tel:+919099018794" className="text-emerald-600 hover:text-emerald-700 text-lg">
+                          +91 90990 18794
                         </a>
-                        <p className="text-sm text-gray-500 mt-1">Anju Samtani</p>
+                        <p className="text-sm text-gray-500 mt-1">Tarjni</p>
                       </div>
                     </div>
                   </CardContent>
@@ -116,7 +116,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">WhatsApp</h3>
                         <a 
-                          href="https://wa.me/919157958031" 
+                          href="https://wa.me/919099018794" 
                           target="_blank" 
                           rel="noopener noreferrer"
                           className="text-emerald-600 hover:text-emerald-700 text-lg"
@@ -138,10 +138,10 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">Address</h3>
                         <p className="text-gray-600 leading-relaxed">
-                          Nagnath Apartment<br />
-                          Sardar Chimabhai Patel Marg,<br />
-                          Daxini Society, Maninagar<br />
-                          Ahmedabad, Gujarat 380008
+                          SAMKIT Bungalow, 23<br />
+                          opp. Derasar Street, Jain Nagar,<br />
+                          Jain Nagar, Paldi<br />
+                          Ahmedabad, Gujarat 380007
                         </p>
                       </div>
                     </div>
@@ -255,7 +255,7 @@ const Contact = () => {
                     </Button>
 
                     <p className="text-sm text-gray-500 text-center">
-                      Or call us directly at <a href="tel:+919157958031" className="text-emerald-600 font-semibold">+91 79907 67955</a>
+                      Or call us directly at <a href="tel:+919099018794" className="text-emerald-600 font-semibold">+91 90990 18794</a>
                     </p>
                   </form>
                 </CardContent>
@@ -274,14 +274,14 @@ const Contact = () => {
               <CardContent className="p-0">
                 <div className="aspect-video">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29383.185368688144!2d72.5755556743164!3d22.9907717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e85b4790ee211%3A0xe5a0b827e77e9c40!2sAnju%E2%80%99s%20Om%20Yoga%20Studio%20(10%2B%20Years%20in%20Business)!5e0!3m2!1sen!2sin!4v1768805000295!5m2!1sen!2sin"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14689.079292903083!2d72.5562715!3d23.0138631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8502b2f8136f%3A0xbfeac5f0df447743!2sYoga%20by%20Tarjni!5e0!3m2!1sen!2sin!4v1768996091727!5m2!1sen!2sin"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Anju’s Om Yoga Studio Location"
+                    title="Yoga by Tarjni Location"
                   ></iframe>
                 </div>
               </CardContent>

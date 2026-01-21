@@ -8,16 +8,16 @@ const About = () => {
   return (
     <div className="about-page">
       <SEOHelmet 
-        title="About Anju’s Om Yoga Studio - Authentic Yoga Studio in Ahmedabad"
-        description="Learn about Anju’s Om Yoga Studio, a trusted yoga studio in Maninagar, Ahmedabad. Meet our expert instructor Anju Samtani and discover our holistic approach to yoga practice."
-        keywords="about Anju’s Om Yoga Studio, Anju Samtani yoga instructor, yoga studio Ahmedabad, authentic yoga practice, Hatha yoga teacher"
+        title="About Yoga by Tarjni - Authentic Yoga Studio in Ahmedabad"
+        description="Learn about Yoga by Tarjni, a trusted yoga studio in Paldi, Ahmedabad. Meet our expert instructor Tarjni and discover our holistic approach to yoga practice."
+        keywords="about Yoga by Tarjni, Tarjni yoga instructor, yoga studio Ahmedabad, authentic yoga practice, Hatha yoga teacher"
       />
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-b from-emerald-50 to-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6 text-gray-900">About Anju’s Om Yoga Studio</h1>
-            <p className="text-2xl text-emerald-600 mb-4">॥ 10+ Years in Business ॥</p>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6 text-gray-900">About Yoga by Tarjni</h1>
+            <p className="text-2xl text-emerald-600 mb-4">॥ Breathe In Peace, Breathe Out Stress ॥</p>
             <p className="text-xl text-gray-600 leading-relaxed">
               Reform Oneself from Om Yoga Studio - A journey towards holistic wellness and inner peace
             </p>
@@ -32,8 +32,8 @@ const About = () => {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                Anju’s Om Yoga Studio was founded with a vision to bring authentic, traditional yoga practices to the modern world. 
-                Located in the heart of Maninagar, Ahmedabad, we have become a trusted sanctuary for those seeking physical, 
+                Yoga by Tarjni was founded with a vision to bring authentic, traditional yoga practices to the modern world. 
+                Located in the heart of Paldi, Ahmedabad, we have become a trusted sanctuary for those seeking physical, 
                 mental, and spiritual wellness.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
@@ -42,7 +42,7 @@ const About = () => {
                 that transforms body, mind, and spirit.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed">
-                With over 100+ satisfied students and a 4.9 rating, Anju’s Om Yoga Studio has established itself as a premier 
+                With over 100+ satisfied students and a 5.0 rating, Yoga by Tarjni has established itself as a premier 
                 yoga destination in Ahmedabad, known for personalized attention, expert guidance, and a nurturing environment.
               </p>
             </div>
@@ -117,17 +117,17 @@ const About = () => {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img
                   src="https://images.unsplash.com/photo-1591343395902-1adcb454c4e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxicmVhdGhpbmclMjBleGVyY2lzZXN8ZW58MHx8fHwxNzY4NzI5MTA1fDA&ixlib=rb-4.1.0&q=85"
-                  alt="Anju Samtani"
+                  alt="Tarjni"
                   className="w-full h-full object-cover"
                 />
               </div>
               
               <div>
-                <h3 className="text-3xl font-bold mb-2 text-gray-900">Anju Samtani</h3>
+                <h3 className="text-3xl font-bold mb-2 text-gray-900">Tarjni</h3>
                 <p className="text-emerald-600 text-xl mb-6 font-semibold">Founder & Lead Instructor</p>
                 
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                  Anju Samtani is an exceptional yoga instructor who truly cares about her students' growth and wellbeing. 
+                  Tarjni is an exceptional yoga instructor who truly cares about her students' growth and wellbeing. 
                   Her class is a great way to relax, stretch and recharge, combining traditional wisdom with modern techniques.
                 </p>
                 
@@ -139,7 +139,7 @@ const About = () => {
 
                 <p className="text-gray-600 text-lg leading-relaxed mb-8">
                   Students appreciate her encouraging approach, varied exercises, and the calm, supportive environment she 
-                  creates. Her dedication to helping students transform their lives through yoga has made Anju’s Om Yoga Studio a 
+                  creates. Her dedication to helping students transform their lives through yoga has made Yoga by Tarjni a 
                   trusted name in Ahmedabad's wellness community.
                 </p>
 
@@ -175,7 +175,7 @@ const About = () => {
               <Button 
                 size="lg" 
                 className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-xl transform hover:scale-105 transition-all duration-300"
-                onClick={() => window.open('https://wa.me/919157958031', '_blank')}
+                onClick={() => window.open('https://wa.me/919099018794', '_blank')}
               >
                 Join Free Demo Class
               </Button>
@@ -183,7 +183,7 @@ const About = () => {
                 size="lg" 
                 variant="outline"
                 className="border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-50 px-8 py-6 text-lg font-semibold rounded-full shadow-xl transform hover:scale-105 transition-all duration-300"
-                onClick={() => window.location.href = 'tel:+919157958031'}
+                onClick={() => window.location.href = 'tel:+919099018794'}
               >
                 <Phone className="mr-2 h-5 w-5" />
                 Call Now
