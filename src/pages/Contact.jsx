@@ -65,9 +65,9 @@ const Contact = () => {
   return (
     <div className="contact-page">
       <SEOHelmet 
-        title="Contact Yoga by Tarjni - Book Free Demo Class | Paldi, Ahmedabad"
-        description="Contact Yoga by Tarjni to book your free demo class. Call +91 90990 18794 or visit us at Kankaria, Paldi, Ahmedabad. Get directions and schedule information."
-        keywords="contact yoga studio Ahmedabad, book yoga class, free demo yoga class, yoga studio location Paldi, Yoga by Tarjni contact number"
+        title="Contact Shraddha yoga space - Book Free Demo Class | Ghodasar, Ahmedabad"
+        description="Contact Shraddha yoga space to book your free demo class. Call +91 94264 61835 or visit us at Kankaria, Ghodasar, Ahmedabad. Get directions and schedule information."
+        keywords="contact yoga studio Ahmedabad, book yoga class, free demo yoga class, yoga studio location Ghodasar, Shraddha yoga space contact number"
       />
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-b from-emerald-50 to-white">
@@ -98,10 +98,10 @@ const Contact = () => {
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">Phone</h3>
-                        <a href="tel:+919099018794" className="text-emerald-600 hover:text-emerald-700 text-lg">
-                          +91 90990 18794
+                        <a href="tel:+919426461835" className="text-emerald-600 hover:text-emerald-700 text-lg">
+                          +91 94264 61835
                         </a>
-                        <p className="text-sm text-gray-500 mt-1">Tarjni</p>
+                        <p className="text-sm text-gray-500 mt-1">Darshana Shah</p>
                       </div>
                     </div>
                   </CardContent>
@@ -116,7 +116,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">WhatsApp</h3>
                         <a 
-                          href="https://wa.me/919099018794" 
+                          href="https://wa.me/919426461835" 
                           target="_blank" 
                           rel="noopener noreferrer"
                           className="text-emerald-600 hover:text-emerald-700 text-lg"
@@ -138,10 +138,10 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-2">Address</h3>
                         <p className="text-gray-600 leading-relaxed">
-                          SAMKIT Bungalow, 23<br />
-                          opp. Derasar Street, Jain Nagar,<br />
-                          Jain Nagar, Paldi<br />
-                          Ahmedabad, Gujarat 380007
+                          Shop no -19, Yash Complex,<br />
+                          near ANANYA APARTMENT,<br />
+                          Mangleshwar Mahadev, Prakash Nagar,Ghodasar, <br />
+                          Ahmedabad, Gujarat 380050
                         </p>
                       </div>
                     </div>
@@ -255,7 +255,7 @@ const Contact = () => {
                     </Button>
 
                     <p className="text-sm text-gray-500 text-center">
-                      Or call us directly at <a href="tel:+919099018794" className="text-emerald-600 font-semibold">+91 90990 18794</a>
+                      Or call us directly at <a href="tel:+919426461835" className="text-emerald-600 font-semibold">+91 94264 61835</a>
                     </p>
                   </form>
                 </CardContent>
@@ -274,14 +274,14 @@ const Contact = () => {
               <CardContent className="p-0">
                 <div className="aspect-video">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14689.079292903083!2d72.5562715!3d23.0138631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8502b2f8136f%3A0xbfeac5f0df447743!2sYoga%20by%20Tarjni!5e0!3m2!1sen!2sin!4v1768996091727!5m2!1sen!2sin"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.1160978555667!2d72.6060725!3d22.9827579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8581b371b5ef%3A0x44f64e46db77a58c!2sShraddha%20yoga%20space!5e0!3m2!1sen!2sin!4v1769173351457!5m2!1sen!2sin"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Yoga by Tarjni Location"
+                    title="Shraddha yoga space Location"
                   ></iframe>
                 </div>
               </CardContent>

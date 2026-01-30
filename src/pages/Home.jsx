@@ -42,17 +42,17 @@ const Home = () => {
   const testimonials = [
     {
       name: 'Mruga Patel',
-      text: "The best place for yog in Ahmedabad. Tarjni is an excellent yogi and a wonderful teacher. The only place where your yog journey is not limited to asanas and postures. She focuses on spiritual journey too. She truly HEALS. The studio has super relaxing vibes. After joining yoga by Tarjni my ANXIETY levels are down and my PCOD is getting better too. Thank you Tarjni 🙏🏻",
+      text: "The best place for yog in Ahmedabad. Darshana Shah is an excellent yogi and a wonderful teacher. The only place where your yog journey is not limited to asanas and postures. She focuses on spiritual journey too. She truly HEALS. The studio has super relaxing vibes. After joining Shraddha yoga space my ANXIETY levels are down and my PCOD is getting better too. Thank you Darshana Shah 🙏🏻",
       rating: 5,
     },
     {
       name: 'Yash Vora',
-      text: "It has been 5 months since I joined Tarjni Mam's yoga classes. That 1 hour of class everyday has been effective in many aspects of daily life; like discipline, punctuality, better state of mind & body. As a Yoga teacher, Tarjni Mam's experience and knowledge is commendable. Adding to it, performing various Sadhguru's practices in daily classes (like Surya-kriya, Aumkar-meditation) have helped me in my spiritual journey. It gives a great head-start to the day..!! Totally recommended..!!",
+      text: "It has been 5 months since I joined Darshana Shah Mam's yoga classes. That 1 hour of class everyday has been effective in many aspects of daily life; like discipline, punctuality, better state of mind & body. As a Yoga teacher, Darshana Shah Mam's experience and knowledge is commendable. Adding to it, performing various Sadhguru's practices in daily classes (like Surya-kriya, Aumkar-meditation) have helped me in my spiritual journey. It gives a great head-start to the day..!! Totally recommended..!!",
       rating: 5,
     },
     {
       name: 'Amisha Bagadia',
-      text: "YOGA BY TARJNI a name that I heard a year back when I decided to start yoga again after almost 2 years of break. After coming to u I realised that doing yoga cannot be my ultimate goal but knowing what yoga and Asana have the fruitful effect in my  daily routine... After coming to the studio the knowledge the strength the positivity that u have given me has helped me in my daily routine.. U taught me that more than physical strength mental strength is more imp... Ur studio and u are a true Inspiration Can't thank u enough Hope this journey is long and I can learn more and more from u Thank u",
+      text: "Shraddha yoga space a name that I heard a year back when I decided to start yoga again after almost 2 years of break. After coming to u I realised that doing yoga cannot be my ultimate goal but knowing what yoga and Asana have the fruitful effect in my  daily routine... After coming to the studio the knowledge the strength the positivity that u have given me has helped me in my daily routine.. U taught me that more than physical strength mental strength is more imp... Ur studio and u are a true Inspiration Can't thank u enough Hope this journey is long and I can learn more and more from u Thank u",
       rating: 5,
     },
   ];
@@ -60,9 +60,9 @@ const Home = () => {
   return (
     <div className="home-page">
       <SEOHelmet 
-        title="Yoga by Tarjni - Best Yoga Classes in Paldi, Ahmedabad | 5.0 Rating"
-        description="Join Yoga by Tarjni for authentic Hatha and Ashtanga yoga classes in Paldi, Ahmedabad. Expert instruction by Tarjni. Morning & evening batches. 5.0 rating with 12+ reviews. Free demo class available."
-        keywords="yoga classes in Paldi, yoga studio in Ahmedabad, morning yoga in Kankaria, best yoga teacher in Ahmedabad, Hatha yoga, Ashtanga yoga, pranayama classes, meditation Ahmedabad"
+        title="Shraddha yoga space - Best Yoga Classes in Ghodasar, Ahmedabad | 5.0 Rating"
+        description="Join Shraddha yoga space for authentic Hatha and Ashtanga yoga classes in Ghodasar, Ahmedabad. Expert instruction by Darshana Shah. Morning & evening batches. 5.0 rating with 12+ reviews. Free demo class available."
+        keywords="yoga classes in Ghodasar, yoga studio in Ahmedabad, morning yoga in Kankaria, best yoga teacher in Ahmedabad, Hatha yoga, Ashtanga yoga, pranayama classes, meditation Ahmedabad"
       />
       {/* Hero Section */}
       <section className="hero-section relative min-h-[90vh] flex items-center justify-center overflow-hidden">
@@ -87,16 +87,16 @@ const Home = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-4 leading-tight">
-            Yoga by Tarjni 
+            Shraddha yoga space 
           </h1>
           <p className="text-xl md:text-2xl mb-2 sanskrit-text opacity-90">|| Breathe In Peace, Breathe Out Stress ||</p>
-          <p className="text-2xl md:text-3xl mb-8 font-medium">Reform Oneself from Yoga by Tarjni</p>
+          <p className="text-2xl md:text-3xl mb-8 font-medium">Reform Oneself from Shraddha yoga space</p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <Button 
               size="lg" 
               className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300"
-              onClick={() => window.location.href = 'tel:+919099018794'}
+              onClick={() => window.location.href = 'tel:+919426461835'}
             >
               <Phone className="mr-2 h-5 w-5" />
               Call Now
@@ -105,7 +105,7 @@ const Home = () => {
               size="lg" 
               variant="outline" 
               className="bg-white/10 backdrop-blur-md hover:bg-white/20 text-white border-2 border-white px-8 py-6 text-lg font-semibold rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300"
-              onClick={() => window.open('https://wa.me/919099018794', '_blank')}
+              onClick={() => window.open('https://wa.me/919426461835', '_blank')}
             >
               Join Free Demo Class
             </Button>
@@ -113,7 +113,7 @@ const Home = () => {
               size="lg" 
               variant="outline" 
               className="bg-white/10 backdrop-blur-md hover:bg-white/20 text-white border-2 border-white px-8 py-6 text-lg font-semibold rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300"
-              onClick={() => window.open('https://maps.app.goo.gl/B3obHXz2k1yQ42vL6', '_blank')}
+              onClick={() => window.open('https://maps.app.goo.gl/p6oq7wjwbwGFHHMP7', '_blank')}
             >
               <MapPin className="mr-2 h-5 w-5" />
               Get Directions
@@ -148,7 +148,7 @@ const Home = () => {
       {/* Highlights Section */}
       <section className="py-20 bg-gradient-to-b from-white to-amber-50">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-gray-900">Why Choose Yoga by Tarjni?</h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-gray-900">Why Choose Shraddha yoga space?</h2>
           <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Transform your life through authentic yoga practice</p>
           
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -159,7 +159,7 @@ const Home = () => {
                 </div>
                 <h3 className="text-2xl font-bold mb-4 text-gray-900">Expert Guidance</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Learn from Tarjni, an experienced instructor dedicated to your personal growth and wellbeing.
+                  Learn from Darshana Shah, an experienced instructor dedicated to your personal growth and wellbeing.
                 </p>
               </CardContent>
             </Card>
@@ -207,9 +207,9 @@ const Home = () => {
             
             <div className="instructor-content order-1 md:order-2">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">Meet Your Instructor</h2>
-              <h3 className="text-3xl font-semibold text-emerald-600 mb-4">Tarjni</h3>
+              <h3 className="text-3xl font-semibold text-emerald-600 mb-4">Darshana Shah</h3>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                Tarjni is an exceptional yoga instructor who truly cares about her students' growth and wellbeing. 
+                Darshana Shah is an exceptional yoga instructor who truly cares about her students' growth and wellbeing. 
                 With years of experience and deep knowledge of traditional yoga practices, she creates a nurturing environment 
                 where students can transform their lives through yoga.
               </p>
@@ -317,35 +317,35 @@ const Home = () => {
       <section className="py-20 bg-gradient-to-b from-white to-amber-50">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-gray-900">Visit Our Studio</h2>
-          <p className="text-center text-gray-600 mb-12">Find us in the heart of Paldi, Ahmedabad</p>
+          <p className="text-center text-gray-600 mb-12">Find us in the heart of Ghodasar, Ahmedabad</p>
           
           <div className="max-w-5xl mx-auto">
             <Card className="border-none shadow-2xl overflow-hidden">
               <CardContent className="p-0">
                 <div className="aspect-video">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14689.079292903083!2d72.5562715!3d23.0138631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8502b2f8136f%3A0xbfeac5f0df447743!2sYoga%20by%20Tarjni!5e0!3m2!1sen!2sin!4v1768996091727!5m2!1sen!2sin"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.1160978555667!2d72.6060725!3d22.9827579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8581b371b5ef%3A0x44f64e46db77a58c!2sShraddha%20yoga%20space!5e0!3m2!1sen!2sin!4v1769173351457!5m2!1sen!2sin"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Yoga by Tarjni Location"
+                    title="Shraddha yoga space Location"
                   ></iframe>
                 </div>
                 <div className="p-8 bg-white">
                   <div className="flex flex-col md:flex-row gap-6 items-center justify-between">
                     <div className="flex-1">
-                      <h3 className="text-2xl font-bold text-gray-900 mb-2">Yoga by Tarjni</h3>
+                      <h3 className="text-2xl font-bold text-gray-900 mb-2">Shraddha yoga space</h3>
                       <p className="text-gray-600 flex items-start gap-2">
                         <MapPin className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
-                        <span>SAMKIT Bungalow, 23, opp. Derasar Street, Jain Nagar, Paldi, Ahmedabad, Gujarat 380007, India</span>
+                        <span>Shop no -19, Yash Complex, near ANANYA APARTMENT, Mangleshwar Mahadev, Prakash Nagar, Ghodasar, Ahmedabad, Gujarat 380050</span>
                       </p>
                     </div>
                     <Button 
                       className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-6 text-lg rounded-full shadow-lg transform hover:scale-105 transition-all duration-300 whitespace-nowrap"
-                      onClick={() => window.open('https://maps.app.goo.gl/B3obHXz2k1yQ42vL6', '_blank')}
+                      onClick={() => window.open('https://maps.app.goo.gl/p6oq7wjwbwGFHHMP7', '_blank')}
                     >
                       <MapPin className="mr-2 h-5 w-5" />
                       Get Directions

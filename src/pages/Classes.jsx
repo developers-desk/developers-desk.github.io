@@ -23,8 +23,8 @@ const Classes = () => {
   return (
     <div className="classes-page">
       <SEOHelmet 
-        title="Yoga Classes & Schedule - Hatha, Ashtanga, Pranayama | Yoga by Tarjni"
-        description="Explore our comprehensive yoga classes including Hatha yoga, Ashtanga yoga, Pranayama, meditation, and more. Morning & evening batches available in Paldi, Ahmedabad. All age groups welcome."
+        title="Yoga Classes & Schedule - Hatha, Ashtanga, Pranayama | Shraddha yoga space"
+        description="Explore our comprehensive yoga classes including Hatha yoga, Ashtanga yoga, Pranayama, meditation, and more. Morning & evening batches available in Ghodasar, Ahmedabad. All age groups welcome."
         keywords="yoga classes schedule, Hatha yoga classes, Ashtanga yoga training, pranayama sessions, meditation classes Ahmedabad, morning yoga batch, evening yoga classes"
       />
       {/* Hero Section */}
@@ -197,13 +197,13 @@ const Classes = () => {
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">Ready to Start Your Practice?</h2>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Join our free demo class and experience the Yoga by Tarjni difference.
+              Join our free demo class and experience the Shraddha yoga space difference.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 size="lg" 
                 className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-xl transform hover:scale-105 transition-all duration-300"
-                onClick={() => window.open('https://wa.me/919099018794?text=Hi,%20I%20would%20like%20to%20join%20the%20free%20demo%20class', '_blank')}
+                onClick={() => window.open('https://wa.me/919426461835?text=Hi,%20I%20would%20like%20to%20join%20the%20free%20demo%20class', '_blank')}
               >
                 Join Free Demo Class
               </Button>
@@ -211,10 +211,10 @@ const Classes = () => {
                 size="lg" 
                 variant="outline"
                 className="border-2 border-emerald-600 text-emerald-600 hover:bg-emerald-50 px-8 py-6 text-lg font-semibold rounded-full shadow-xl transform hover:scale-105 transition-all duration-300"
-                onClick={() => window.location.href = 'tel:+919099018794'}
+                onClick={() => window.location.href = 'tel:+919426461835'}
               >
                 <Phone className="mr-2 h-5 w-5" />
-                Call Us: +91 90990 18794
+                Call Us: +91 94264 61835
               </Button>
             </div>
           </div>
